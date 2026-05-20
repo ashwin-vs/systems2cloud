@@ -84,8 +84,10 @@ function ServiceDetails() {
 
                             {/* Main Title */}
                             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-8 leading-tight">
-                                {service.title}
-                                <span className="text-yellow-500 block mt-2">Solutions</span>
+                                {service.title.split(" ").slice(0, -1).join(" ")}{" "}
+                                <span className="text-yellow-500">
+                                    {service.title.split(" ").slice(-1)}
+                                </span>
                             </h1>
 
                             {/* Description */}
@@ -128,19 +130,19 @@ function ServiceDetails() {
 
                                 {/* Bottom CTA */}
                                 <div className="mt-8">
-                                        
+
                                 </div>
-                                
+
                             </div>
                             <button
-                                             onClick={() => {
-    console.log("clicked");
-    navigate('/contactus');
-  }}
-                                            className="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-4 rounded-xl font-semibold text-lg transition-all hover:shadow-xl"
-                                        >
-                                            Schedule a Consultation 
-                                        </button>
+                                onClick={() => {
+                                    console.log("clicked");
+                                    navigate('/contactus');
+                                }}
+                                className="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-4 rounded-xl font-semibold text-lg transition-all hover:shadow-xl"
+                            >
+                                Schedule a Consultation
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -291,10 +293,10 @@ function ServiceDetails() {
                                 Contact our experts for a personalized consultation and discover how our solutions can drive your business growth.
                             </p>
                             <button
-                              onClick={() => {
-    console.log("clicked");
-    navigate('/contactus');
-  }}
+                                onClick={() => {
+                                    console.log("clicked");
+                                    navigate('/contactus');
+                                }}
                                 className="bg-white text-emerald-700 hover:bg-yellow-50 px-10 py-4 rounded-xl font-bold text-lg transition-all duration-300 hover:shadow-2xl"
                             >
                                 Schedule a Consultation

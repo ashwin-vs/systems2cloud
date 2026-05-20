@@ -126,5 +126,61 @@ export const servicesData = [
       "Support knowledge base",
       "System health monitoring"
     ]
+  },
+  {
+    id: "corporate-training",
+    title: "Corporate Training Programs",
+    category: "Professional Development",
+    description: "Comprehensive corporate training solutions designed to upskill teams in enterprise technologies, automation, cloud platforms, AI, and business applications.",
+    image: Meeting2,
+    overview: "Empower your workforce with industry-focused corporate training programs tailored for modern enterprises. Our expert-led sessions combine practical knowledge, real-world use cases, and hands-on learning to help organizations improve productivity, innovation, and technical excellence.",
+
+    features: [
+      "CNC Training",
+      "Orchestrator Training",
+      "ServiceNow Trainings",
+      "SAP Trainings",
+      "Microsoft Trainings",
+      "AI Training"
+    ],
+
+    benefits: [
+      "Enhanced employee productivity",
+      "Improved technical expertise",
+      "Faster digital transformation adoption",
+      "Hands-on practical learning",
+      "Industry-relevant skill development",
+      "Increased organizational efficiency"
+    ],
+
+    process: [
+      "Training Needs Assessment",
+      "Curriculum Planning",
+      "Customized Training Delivery",
+      "Hands-on Workshops & Labs",
+      "Assessment & Certification",
+      "Post-Training Support"
+    ],
+
+    technologies: [
+      "JD Edwards CNC",
+      "JD Edwards Orchestrator",
+      "ServiceNow",
+      "SAP",
+      "Microsoft Azure",
+      "Microsoft 365",
+      "Power Platform",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+
+    deliverables: [
+      "Training materials & documentation",
+      "Hands-on lab exercises",
+      "Recorded training sessions",
+      "Skill assessment reports",
+      "Completion certificates",
+      "Post-training support resources"
+    ]
   }
 ];
